@@ -1,0 +1,27 @@
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<title>𝕸𝖚𝖘𝖎𝖈🌹𝕮𝖍𝖔𝖎𝖈𝖊𝖘</title>
+</head>
+<body>
+
+<audio id="radioPlayer" autoplay muted
+       src="https://stream.rcast.net/200586"
+       playsinline></audio>
+
+<script>
+const player = document.getElementById("radioPlayer");
+
+// 
+document.addEventListener("click", enableSound, { once: true });
+document.addEventListener("touchstart", enableSound, { once: true });
+document.addEventListener("scroll", enableSound, { once: true });
+
+function enableSound() {
+  player.muted = false;
+  player.play().catch(()=>{});
+}
+</script>
+
+</body>
+</html>
